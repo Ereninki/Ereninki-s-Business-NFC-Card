@@ -12,6 +12,7 @@ This is a business nfc card that can open your website, github or anything you w
 In the schematics i just followed the guide but on the pcb edge side i just made my own design where it looks like it has little ears on the top of the pcb.
 For the silkscreen design i used a orpheus arm coming from the and my profile picture, turned the into a svg file and imported them!!
 I really enjoyed making this card and its my first serious pcb design.
+And btw according to JLCPCB tall of the cost is 21.25$
 
 # PCB
 
